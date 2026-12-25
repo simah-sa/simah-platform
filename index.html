@@ -48,7 +48,7 @@ const T=new Date('2026-12-26T00:35:00+03:00').getTime();
 const p=n=>String(n).padStart(2,'0');
 function tick(){let d=Math.max(0,Math.floor((T-Date.now())/1000));
  h.textContent=p(Math.floor(d/3600));m.textContent=p(Math.floor(d%3600/60));s.textContent=p(d%60);
- if(d>0)setTimeout(tick,1000-Date.now()%1000)}
+ if(d>0)setTimeout(tick,1000-Date.now()%1000);else location.replace('platform.html')}
 const h=document.getElementById('h'),m=document.getElementById('m'),s=document.getElementById('s');tick();
 </script>
 </body>
